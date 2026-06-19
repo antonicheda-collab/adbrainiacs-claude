@@ -1,7 +1,7 @@
 ﻿# AdBrainiacs Claude
 
-This repositary contains workflows and automations for the AdBrainiacs team.
+This repository contains workflows and automations for the AdBrainiacs team.
 
 ## Getting Started
 
-Clone this repo and follow the setup instrucions in the docs folder.
+Clone this repo and follow the setup instructions in the docs folder.
